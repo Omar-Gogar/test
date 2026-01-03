@@ -1,0 +1,307 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Alegreya Sans", sans-serif;
+}
+.clear_fix{
+    clear: both;
+}
+/* start home page */
+.home{
+    background-image: url(./assets/home.jpg);
+    height: 100vh;
+    background-size: 100% 100%;
+}
+.nav{
+    background-color: rgba(0, 0, 0,0);
+}
+.container{
+    width: 80%;
+    margin: auto;
+    padding-top: 10px;
+}
+.nav .nav_logo{
+    float: left;
+}
+.nav .nav_logo img{
+    width: 50px;
+    display: inline-block;
+    vertical-align: middle;
+
+}
+.nav .nav_logo h2{
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 32px;
+    font-weight: 600;
+    color: aliceblue;
+
+}
+.nav .nav_links{
+    float: right;
+}
+.nav_links ul li{
+    float: left;
+    list-style: none;
+    padding: 13px;
+    font-size: 22PX;
+}
+.nav_links ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 18px;
+}
+.home_caption{
+    text-align: center;
+    padding: 100px;
+    line-height: 60px;
+    width: 800px;
+    margin: auto;
+    color: white;
+}
+.home_caption p{
+    font-size: 22px;
+}
+.home_caption h1{
+    font-size: 76px;
+    font-family: "Alegreya", serif;
+}
+.home_caption button{
+    padding: 15px 25px;
+    font-size: 16px;
+    border: none;
+    margin-right: 5px;
+    color: white;
+    margin-top: 15px;
+    font-weight: 700;
+}
+.home_caption .colored{
+    background-color: #8E7754;
+}
+.home_caption .bordered{
+    background-color: transparent;
+    border: 1px solid white;
+}
+/* end home page */
+
+/* start who we are page */
+.who_we_are{
+    padding: 80px 0px;
+}
+.who_we_are .who_img{
+    display: inline-block;
+    vertical-align: middle;
+    width: 49%;
+}
+.who_we_are .who_img img{
+    width: 100%;
+}
+.who_we_are .who_text{
+    display: inline-block;
+    vertical-align: middle;
+    width: 40%;
+    padding-left: 50px;
+
+}
+.who_we_are .who_text h3{
+    font-size: 32px;
+    padding-bottom: 40px;
+    font-weight: 400;
+}
+.who_we_are .who_text p{
+    line-height: 30px;
+    padding-bottom: 40px;
+    font-weight: 400;
+    color: rgb(104, 104, 104);
+
+}
+.who_text ul li {
+    list-style: none;
+}
+.style_line img{
+    display: inline-block;
+    vertical-align: middle;
+}
+.style_line p{
+    display: inline-block;
+}
+/* end who we are page */
+
+/* start our location page */
+.our_location{
+    padding-top: 80px;
+}
+.our_location .location_text{
+    display: inline-block;
+    vertical-align: middle;
+    width: 49%;
+    padding-right: 9%;
+}
+.our_location .location_text h3{
+    font-size: 32px;
+    padding-bottom: 40px;
+    font-weight: 400;
+}
+.our_location .location_text p{
+    line-height: 30px;
+    padding-bottom: 40px;
+    font-weight: 400;
+    font-size: 17px;
+    color: rgb(104, 104, 104);
+
+}
+.our_location .location_img{
+    display: inline-block;
+    vertical-align: middle;
+    width: 49%;
+
+}
+.our_location .location_img img{
+    width: 100%;
+}
+/* end our location page */
+
+/* start our banking page */
+.our_banking{
+    text-align: center;
+    margin-bottom: 100px;
+}
+.our_banking .banking_peice{
+    width: 33%;
+    float: left;
+    padding-right: 40px;
+    
+    
+}
+.our_banking .container h2{
+    font-size: 30px;
+    font-weight: 300;
+    padding: 100px 0 30px;
+    font-weight: 400;
+}
+.our_banking .container p{
+    padding-bottom: 40px;
+    font-size: 17px;
+    color: rgba(0, 0, 0,.6);
+    
+}
+.our_banking .banking_peice img{
+    width: 100%;
+}
+.our_banking .banking_peice h3{
+    padding: 40px 0 20px;
+    font-size: 22px;
+    font-weight: 400;
+}
+.our_banking .banking_peice p{
+    width: 80%;
+    font-size: 17px;
+    margin: auto;
+    line-height: 30px;
+    color: rgba(0, 0, 0,.6);
+
+}
+/* end our banking page */
+/* start contact info page */
+.contact_info{
+    margin-bottom: 100px;
+}
+.left_side{
+    float: left;
+    width: 50%;
+    padding-right: 10%;
+}
+.right_side{
+    float: right;
+    width: 50%;
+}
+.right_side img{
+    width: 100%;
+}
+.left_side h3{
+    font-size: 32px;
+    font-weight: 400;
+    padding-bottom: 30px;
+
+}
+.left_side p{
+    line-height: 30px;
+    font-size: 17px;
+    color: rgba(0, 0, 0,.6);
+
+}
+.left_side ul img{
+    display: inline-block;
+    vertical-align: middle;
+    padding-right: 10px;
+}
+.left_side ul{
+    margin-top: 20px;
+}
+
+.left_side ul li{
+    padding: 10px 0;
+    list-style: none;
+}
+.left_side ul p{
+    display: inline-block;
+    vertical-align: middle;
+}
+/* end contact info page */
+
+/* start footer page */
+
+.footer{
+    background-color:rgb(64, 61, 56);
+    color: rgba(255, 255, 255,0.6);
+}
+.sec{
+    float: left;
+    width: 25%;
+    padding-right: 20px;
+
+}
+.sec li {
+    border-bottom: 0.5px solid rgba(255, 255, 255,0.1);
+    list-style: none;
+    padding: 12px 0;
+}
+.sec .no_border{
+    border: none;
+}
+
+
+span{
+    display: block;
+    padding: 5px 0;
+}
+.sec h4{
+    color: white;
+    padding-bottom: 18px;
+    font-weight: 400;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.sec_1{
+    padding-right: 3%;
+}
+.sec p{
+    font-size: 16px;
+    line-height: 30px;
+    padding-right: 5%;
+}
+/* end footer page */
+/* start information page */
+.information{
+    text-align: center;
+    background-color: #353330;
+    padding-top: 70px;
+}
+.information p{
+    color: rgb(119, 119, 119);
+    padding: 40px;
+}
+
+
+
